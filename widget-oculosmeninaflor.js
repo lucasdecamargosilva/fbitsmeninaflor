@@ -284,7 +284,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
             border-bottom: 1px solid var(--c-line);
             padding-bottom: 22px; margin-bottom: 0;
         }
-        #q-header-provador h1 {
+        #q-header-provador h1, #q-header-provador .q-header-titulo {
             margin: 0;
             font-family: var(--font-display);
             font-size: 22px; letter-spacing: 4px;
@@ -723,7 +723,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
 
                     <!-- Persistent header (all steps) -->
                     <div id="q-header-provador">
-                        <h1>Provador Virtual</h1>
+                        <div class="q-header-titulo">Provador Virtual</div>
                         <img src="https://lotusoculos.fbitsstatic.net/sf/img/Logo.png?theme=loja_com_novo_checkout&v=202606271648&w=" alt="Óculos Menina Flor" style="height:44px;width:auto;max-width:200px;object-fit:contain;"/>
                     </div>
 
